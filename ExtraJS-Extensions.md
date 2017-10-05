@@ -2,6 +2,7 @@ All known `extrajs` extensions are listed below.
 
 - [extrajs-color](https://github.com/chharvey/extrajs-color/)
 - [extrajs-dom](https://github.com/chharvey/extrajs-dom/)
+- [extrajs-view](https://github.com/chharvey/extrajs-view/)
 
 ***
 
