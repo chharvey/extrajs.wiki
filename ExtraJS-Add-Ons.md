@@ -1,4 +1,6 @@
-All known `extrajs` extensions are listed below.
+Add-ons to ExtraJS are packages that follow the spirit of ExtraJS: modules and/or classes that extend basic javascript functionality.
+
+All known `extrajs` add-ons are listed below.
 
 - [extrajs-color](https://github.com/chharvey/extrajs-color/)
 - [extrajs-dom](https://github.com/chharvey/extrajs-dom/)
