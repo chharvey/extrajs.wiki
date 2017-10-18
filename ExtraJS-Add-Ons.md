@@ -3,6 +3,7 @@ Add-ons to ExtraJS are packages that follow the spirit of ExtraJS: modules and/o
 All known `extrajs` add-ons are listed below.
 
 - [extrajs-color](https://github.com/chharvey/extrajs-color/)
+- [extrajs-geo](https://github.com/chharvey/extrajs-geo/)
 - [extrajs-dom](https://github.com/chharvey/extrajs-dom/)
 - [extrajs-view](https://github.com/chharvey/extrajs-view/)
 
